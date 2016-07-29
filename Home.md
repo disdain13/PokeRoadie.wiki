@@ -1,4 +1,3 @@
-##PokeRoadie - Advanced PokemonGo Bot##
 ###Welcome to the PokeRoadie Wiki
 
 Here you will find all kinds of useful information about features, settings, and usage. 
