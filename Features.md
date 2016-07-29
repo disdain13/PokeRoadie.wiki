@@ -1,5 +1,5 @@
 
-<h2>Unique Features - Compared to Others</h2>
+<h2>Features</h2>
  - <b>Pokemon Moves Imported</b><br/>All the pokemon move/attack/status information imported.<br/>Used in NEW <i>True Value</i> calculations for determining the value of a pokemon.<br/><br/>
 
  - <b>Pokemon True Value</b><br/>Developed a new formula to calculate the <i>True Value</i> of pokemon.<br/>Value is based on CP, Perfect %, Level, Move Power, and Move Accuracy.<br/>Can now use value "V" in <b>PriorityType</b> setting to Transfer based on <i>True Value</i>.<br />Can set <b>KeepAboveV</b> setting to keep any pokemon equal to or above the specified <i>True Value</i>.<br/><br/>
