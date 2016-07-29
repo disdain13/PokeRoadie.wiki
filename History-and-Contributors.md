@@ -1,5 +1,4 @@
-#PokeRoadie#
-##Advanced PokemonGo Bot##
+##PokeRoadie - Advanced PokemonGo Bot##
 ###In the beginning, There was a game which many felt the need to exploit and pillage in a programmatic fashion.###
 
 *[Ferox](https://github.com/FeroxRev/Pokemon-Go-Rocket-API)*
