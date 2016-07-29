@@ -49,7 +49,7 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>KeepAboveV</b><br/>If a pokemon V (<i>True Value</i>) is => the value specified by this setting, it will NEVER be transferred. Setting this value to 0 will disable this filter.<br/><br/>
 
- - <b>MaxSecondsBetweenStops</b><br/>When a destination is going to take a while to get to, it helps to speed up. This setting gives it a number to shoot for. It is used with the <b>MinSpeed</b> and <b>MinSpeed</b> settings, to calculate how fast to go.<br/><br/>
+ - <b>MaxSecondsBetweenStops</b><br/>When a destination is going to take a while to get to, it helps to speed up. This setting gives it a number to shoot for. It is used with the <b>MinSpeed</b> and <b>MaxSpeed</b> settings, to calculate how fast to go.<br/><br/>
 
  - <b>MaxDistance</b><br/>The maximum radius in meters to explore around your current destination.<br/><br/>
 
