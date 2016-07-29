@@ -1,8 +1,6 @@
 #PokeRoadie#
 ##Advanced PokemonGo Bot##
-###History and Contributors###
-
-*In the beginning, There was a game which many felt the need to exploit and pillage in a programmatic fashion.*
+###In the beginning, There was a game which many felt the need to exploit and pillage in a programmatic fashion.###
 
 *[Ferox](https://github.com/FeroxRev/Pokemon-Go-Rocket-API)*
  wrote the .Net wrapper for talking to the PokemonGo servers. This included generation of classes which represented the data, and the foundation for communicating using them. PokeRoadie uses a 99% pure FeroxRev API implementation, so he is responsible for quite a bit of the code.
