@@ -1,4 +1,4 @@
-<h2><a name="features">Easy To Use!</a></h2>
+<h2><a name="features">Easy To Use!</a></h2><br/>
  - <b>[Download the latest release.](https://github.com/disdain13/PokeRoadie/releases)</b></a><br/><br/>
  - Unzip to any directory<br/><br/>
  - <b>Notice</b> - By default, advanced functions like transfers, evolution, and destinations are disabled. To enable these features checkout the <b>Configs\Settings.xml</b> file, as well as other files in that directory.<br/><br/>
