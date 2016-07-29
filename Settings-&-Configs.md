@@ -2,6 +2,12 @@ PokeRoadie is vastly configurable. The advanced features can currently be access
 <h3>Configs\Settings.xml</h3>
 The primary settings file where most configuration will be done. In a few cases, like Global Destinations and Recycling, you will go into other files.<br/><br/>
 
+---
+ - <b>Password</b><br/>Password for the account you want to login on.<br/><br/>
+
+ - <b>Username</b><br/>Username for the account you want to login on.<br/><br/>
+
+---
  - <b>AuthType</b><br/>The type of login authentication for PokemonGo. Valid values are (default) <b>Google</b>, and <b>Ptc</b>.<br/><br/>
 
  - <b>CatchPokemon</b><br/>Specifies if we should catch pokemon while traveling. Otherwise, only pokestops will be harvested.<br/><br/>
@@ -54,11 +60,13 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>PrioritizeStopsWithLures</b><br/>[Under Construction]<br/><br/>
 
- - <b>Password</b><br/>Password for the account you want to login on.<br/><br/>
-
- - <b>Username</b><br/>Username for the account you want to login on.<br/><br/>
-
  - <b>TransferPokemon</b><br/>Enable automatic transfers based on value specified by the <b>PriorityType</b> setting.<br/><br/>
+
+ - <b>TransferBelowCp</b><br/>Will transfer <b>ALL</b> pokemon with a Cp <= the value specified. This does override all "Keep" settings.<br/><br/>
+
+ - <b>TransferBelowIV</b><br/>Will transfer <b>ALL</b> pokemon with a Perfect % <= the value specified. This does override all "Keep" settings.<br/><br/>
+
+ - <b>TransferBelowV</b><br/>Will transfer <b>ALL</b> pokemon with a <i>True Value</i> <= the value specified. This does override all "Keep" settings.<br/><br/>
 
  - <b>KeepDuplicateAmount</b><br/>The acceptable number of each species to keep based on value specified by the <b>PriorityType</b> setting. The default value is 2.<br/><br/>
 
@@ -71,9 +79,3 @@ The primary settings file where most configuration will be done. In a few cases,
  - <b>MaxSpeed</b><br/>The maximum speed (in kilometers per hour) your player will walk/drive when exploring a destination for pokestops and pokemon. Setting this above 80 usually results in pokemon fleeing during encounters.<br/><br/>
 
  - <b>PriorityType</b><br/>Determines how to prioritize pokemon for transfer and evolution. The valid setting values are (default) <b>V</b> for <i>True Value</i>, <b>IV</b> for Perfection %, and <b>CP</b> for Combat Points.<br/><br/>
-
- - <b>TransferBelowCp</b><br/>Will transfer <b>ALL</b> pokemon with a Cp <= the value specified. This does override all "Keep" settings.<br/><br/>
-
- - <b>TransferBelowIV</b><br/>Will transfer <b>ALL</b> pokemon with a Perfect % <= the value specified. This does override all "Keep" settings.<br/><br/>
-
- - <b>TransferBelowV</b><br/>Will transfer <b>ALL</b> pokemon with a <i>True Value</i> <= the value specified. This does override all "Keep" settings.<br/><br/>
