@@ -1,40 +1,73 @@
 PokeRoadie is vastly configurable. The advanced features can currently be accessed through a series of configuration files. Below is a breakdown of each settings related file.
 <h3>Configs\Settings.xml</h3>
 The primary settings file where most configuration will be done. In a few cases, like Global Destinations and Recycling, you will go into other files.<br/><br/>
- - <b>AuthType</b><br/>The type of login authentication for PokemonGo. Valid values are (default) <b>Google</b>, and <b>Ptc</b>. 
- - <b>CatchPokemon</b><br/>Specifies if we should catch pokemon while traveling. Otherwise, only pokestops will be harvested.
- - <b>CatchWhileFlying</b><br/>Specifies if we should catch pokemon while flying. This is not suggested because you will waste pokeballs. Once moving beyond 75 kph, most encounters will result in the creature Fleeing immediately.
- - <b>CurrentAltitude</b><br/>The current altitude of the player.
- - <b>CurrentLatitude</b><br/>The current latitude of the player.
- - <b>CurrentLongitude</b><br/>The current longitude of the player.
- - <b>DestinationIndex</b><br/>The index number of the <i>Global Destination</i> the player is currently at.
- - <b>DestinationsEnabled</b><br/>Specifies if <i>Global Destinations</i> are active. Harvest pokestops/pokemon at each <i>Global Destination</i> defined in the <b>Configs\DestinationCoords.ini</b> file. Each <i>Global Destination</i> can be harvested for a configurable number of minutes, defined by the <b>MinutesPerDestination</b> setting.
- - <b>DisplayAllPokemonInLog</b><br/>Display a complete pokemon list in periodacal statistics. 
- - <b>DisplayRefreshMinutes</b><br/>The number of minutes between rendering the periodical statistics.
- - <b>EnableSpeedAdjustment</b><br/>When enabled, the program will attempt to reduce travel time below the seconds specified in the <b>MaxSecondsBetweenStops</b> setting, by increasing the travel speed until it hits the value specified in the <b>MaxSpeed</b> setting.
- - <b>EnableSpeedRandomizer</b><br/>When enabled, speed will be randomly adjusted up to 3kph. This provides a more realistic simulation.
- - <b>EvolveOnlyPokemonAboveIV</b><br/>Evolve pokemon with a IV (Perfect %) equal to this or above.
- - <b>EvolveOnlyPokemonAboveIVValue</b><br/>Specifies if evolution is based on IV (Perfect %). If enabled, only pokemon with an IV equal to or above the value specified in <b>EvolveOnlyPokemonAboveIV</b> will be considered.
- - <b>EvolvePokemon</b><br/>Enables automatic evolution of pokemon.
- - <b>FlyingEnabled</b><br/>Enables fast-traveling between <i>Global Destinations</i>. Will travel at the speed specified in the <b>FlyingSpeed</b> setting.
- - <b>FlyingSpeed</b><br/>The base speed to travel between <i>Global Destinations</i> when <b>FlyingEnabled</b> settings is true
- - <b>KeepAboveCP</b><br/>If a pokemon CP is => the value specified by this setting, it will NEVER be transferred. Setting this value to 0 will disable this filter.
- - <b>KeepAboveIV</b><br/>If a pokemon IV (Perfect %) is => the value specified by this setting, it will NEVER be transferred. Setting this value to 0 will disable this filter.
- - <b>KeepAboveV</b><br/>If a pokemon V (<i>True Value</i>) is => the value specified by this setting, it will NEVER be transferred. Setting this value to 0 will disable this filter.
- - <b>LoiteringActive</b><br/>
- - <b>MaxSecondsBetweenStops</b><br/>
- - <b>MaxDistance</b><br/>
- - <b>MinutesPerDestination</b><br/>
- - <b>MoveWhenNoStops</b><br/>
- - <b>NotTransferPokemonsThatCanEvolve</b><br/>
- - <b>PrioritizeStopsWithLures</b><br/>
- - <b>Password</b><br/>Password for the account you want to login on.
- - <b>Username</b><br/>Username for the account you want to login on.
- - <b>TransferPokemon</b><br/>Enable automatic transfers based on value specified by the <b>PriorityType</b> setting.<br/>
- - <b>KeepDuplicateAmount</b><br/>The acceptable number of each species to keep based on value specified by the <b>PriorityType</b> setting. The default value is 2.<br/>
- - <b>UseLuckyEggs</b><br/>Specifies if a Lucky Egg should be used when automatically evolving pokemon.
- - <b>UsePokemonToNotCatchList</b><br/>Specifies if the <i>Configs\PokemonsNotToCatch.ini</i> file should be used to ignore specific pokemon. Pokemon listed in this file will be ignored during encounters.<br/>
- - <b>MinSpeed</b><br/>The minimum speed (in kilometers per hour) your player will walk/drive when exploring a destination for pokestops and pokemon.<br/>
- - <b>MaxSpeed</b><br/>The maximum speed (in kilometers per hour) your player will walk/drive when exploring a destination for pokestops and pokemon. Setting this above 80 usually results in pokemon fleeing during encounters.<br/>
- - <b>PriorityType</b><br/>Determines how to prioritize pokemon for transfer and evolution. The valid setting values are (default) <b>V</b> for <i>True Value</i>, <b>IV</b> for Perfection %, and <b>CP</b> for Combat Points.<br/>
-<br/><br/>
+
+ - <b>AuthType</b><br/>The type of login authentication for PokemonGo. Valid values are (default) <b>Google</b>, and <b>Ptc</b>.<br/><br/>
+
+ - <b>CatchPokemon</b><br/>Specifies if we should catch pokemon while traveling. Otherwise, only pokestops will be harvested.<br/><br/>
+
+ - <b>CatchWhileFlying</b><br/>Specifies if we should catch pokemon while flying. This is not suggested because you will waste pokeballs. Once moving beyond 75 kph, most encounters will result in the creature Fleeing immediately.<br/><br/>
+
+ - <b>CurrentAltitude</b><br/>The current altitude of the player.<br/><br/>
+
+ - <b>CurrentLatitude</b><br/>The current latitude of the player.<br/><br/>
+
+ - <b>CurrentLongitude</b><br/>The current longitude of the player.<br/><br/>
+
+ - <b>DestinationIndex</b><br/>The index number of the <i>Global Destination</i> the player is currently at.<br/><br/>
+
+ - <b>DestinationsEnabled</b><br/>Specifies if <i>Global Destinations</i> are active. Harvest pokestops/pokemon at each <i>Global Destination</i> defined in the <b>Configs\DestinationCoords.ini</b> file. Each <i>Global Destination</i> can be harvested for a configurable number of minutes, defined by the <b>MinutesPerDestination</b> setting.<br/><br/>
+
+ - <b>DisplayAllPokemonInLog</b><br/>Display a complete pokemon list in periodacal statistics. <br/><br/>
+
+ - <b>DisplayRefreshMinutes</b><br/>The number of minutes between rendering the periodical statistics.<br/><br/>
+
+ - <b>EnableSpeedAdjustment</b><br/>When enabled, the program will attempt to reduce travel time below the seconds specified in the <b>MaxSecondsBetweenStops</b> setting, by increasing the travel speed until it hits the value specified in the <b>MaxSpeed</b> setting.<br/><br/>
+
+ - <b>EnableSpeedRandomizer</b><br/>When enabled, speed will be randomly adjusted up to 3kph. This provides a more realistic simulation.<br/><br/>
+
+ - <b>EvolveOnlyPokemonAboveIV</b><br/>Evolve pokemon with a IV (Perfect %) equal to this or above.<br/><br/>
+
+ - <b>EvolveOnlyPokemonAboveIVValue</b><br/>Specifies if evolution is based on IV (Perfect %). If enabled, only pokemon with an IV equal to or above the value specified in <b>EvolveOnlyPokemonAboveIV</b> will be considered.<br/><br/>
+
+ - <b>EvolvePokemon</b><br/>Enables automatic evolution of pokemon.<br/><br/>
+
+ - <b>FlyingEnabled</b><br/>Enables fast-traveling between <i>Global Destinations</i>. Will travel at the speed specified in the <b>FlyingSpeed</b> setting.<br/><br/>
+
+ - <b>FlyingSpeed</b><br/>The base speed to travel between <i>Global Destinations</i> when <b>FlyingEnabled</b> settings is true.<br/><br/>
+
+ - <b>KeepAboveCP</b><br/>If a pokemon CP is => the value specified by this setting, it will NEVER be transferred. Setting this value to 0 will disable this filter.<br/><br/>
+
+ - <b>KeepAboveIV</b><br/>If a pokemon IV (Perfect %) is => the value specified by this setting, it will NEVER be transferred. Setting this value to 0 will disable this filter.<br/><br/>
+
+ - <b>KeepAboveV</b><br/>If a pokemon V (<i>True Value</i>) is => the value specified by this setting, it will NEVER be transferred. Setting this value to 0 will disable this filter.<br/><br/>
+
+ - <b>MaxSecondsBetweenStops</b><br/>[Under Construction]<br/><br/>
+
+ - <b>MaxDistance</b><br/>[Under Construction]<br/><br/>
+
+ - <b>MinutesPerDestination</b><br/>[Under Construction]<br/><br/>
+
+ - <b>MoveWhenNoStops</b><br/>[Under Construction]<br/><br/>
+
+ - <b>NotTransferPokemonsThatCanEvolve</b><br/>[Under Construction]<br/><br/>
+
+ - <b>PrioritizeStopsWithLures</b><br/>[Under Construction]<br/><br/>
+
+ - <b>Password</b><br/>Password for the account you want to login on.<br/><br/>
+
+ - <b>Username</b><br/>Username for the account you want to login on.<br/><br/>
+
+ - <b>TransferPokemon</b><br/>Enable automatic transfers based on value specified by the <b>PriorityType</b> setting.<br/><br/>
+
+ - <b>KeepDuplicateAmount</b><br/>The acceptable number of each species to keep based on value specified by the <b>PriorityType</b> setting. The default value is 2.<br/><br/>
+
+ - <b>UseLuckyEggs</b><br/>Specifies if a Lucky Egg should be used when automatically evolving pokemon.<br/><br/>
+
+ - <b>UsePokemonToNotCatchList</b><br/>Specifies if the <i>Configs\PokemonsNotToCatch.ini</i> file should be used to ignore specific pokemon. Pokemon listed in this file will be ignored during encounters.<br/><br/>
+
+ - <b>MinSpeed</b><br/>The minimum speed (in kilometers per hour) your player will walk/drive when exploring a destination for pokestops and pokemon.<br/><br/>
+
+ - <b>MaxSpeed</b><br/>The maximum speed (in kilometers per hour) your player will walk/drive when exploring a destination for pokestops and pokemon. Setting this above 80 usually results in pokemon fleeing during encounters.<br/><br/>
+
+ - <b>PriorityType</b><br/>Determines how to prioritize pokemon for transfer and evolution. The valid setting values are (default) <b>V</b> for <i>True Value</i>, <b>IV</b> for Perfection %, and <b>CP</b> for Combat Points.<br/><br/>
