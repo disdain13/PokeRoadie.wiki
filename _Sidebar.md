@@ -1,1 +1,1 @@
-Feature Highlights
+<b>Feature Highlights</b>
