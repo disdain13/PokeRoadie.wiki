@@ -1,2 +1,1 @@
-#PokeRoadie#
-##Advanced PokemonGo Bot##
+##PokeRoadie - Advanced PokemonGo Bot##
