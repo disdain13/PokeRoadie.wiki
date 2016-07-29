@@ -1,6 +1,6 @@
 #PokeRoadie#
 ##Advanced PokemonGo Bot##
-###History and Conributors###
+###History and Contributors###
 
 In the beginning, There was a game which many felt the need to exploit and pillage in a programmatic fashion.
 
