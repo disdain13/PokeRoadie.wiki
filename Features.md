@@ -17,3 +17,5 @@
  - <b>Settings Re-Write</b><br/> Have re-written the entire settings system to work out of the "Configs" directory.<br/>No longer using user specific settings stored in the AppData.<br/><br/>
 
  - <b>Anti Soft Ban</b><br/> Detects "Soft Ban" through capture attempts and pokestop visits.<br/>Resolves the ban at a reasonable rate, usually lifted within 10 minutes (instead of 3 hours).<br/><br/>
+
+ - <b>Transfer Re-Write</b><br/>More configurable transfer system.<br/>Resolved several long standing bugs.<br/><br/>
