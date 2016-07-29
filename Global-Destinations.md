@@ -6,7 +6,7 @@ Enable <i>Global Destinations</i> by setting the <b>DestinationsEnabled</b> valu
 
 <h3>Tell It Where to Go</h3>
 <b>Edit Configs\DestinationCoords.ini</b><br/>
-Each destination line should be in the following format:<br/><br/>
+Each destination line should be in the following format:<br/>
 
 <b>latitude:longitude:altitude:name</b><br/><br/>
 For example, the following contents would lead you on a tour of Southern California:<br/><br/>
