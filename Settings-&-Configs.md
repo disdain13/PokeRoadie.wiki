@@ -71,3 +71,9 @@ The primary settings file where most configuration will be done. In a few cases,
  - <b>MaxSpeed</b><br/>The maximum speed (in kilometers per hour) your player will walk/drive when exploring a destination for pokestops and pokemon. Setting this above 80 usually results in pokemon fleeing during encounters.<br/><br/>
 
  - <b>PriorityType</b><br/>Determines how to prioritize pokemon for transfer and evolution. The valid setting values are (default) <b>V</b> for <i>True Value</i>, <b>IV</b> for Perfection %, and <b>CP</b> for Combat Points.<br/><br/>
+
+ - <b>TransferBelowCp</b><br/>Will transfer <b>ALL</b> pokemon with a Cp <= the value specified. This does override all "Keep" settings.<br/><br/>
+
+ - <b>TransferBelowIV</b><br/>Will transfer <b>ALL</b> pokemon with a Perfect % <= the value specified. This does override all "Keep" settings.<br/><br/>
+
+ - <b>TransferBelowV</b><br/>Will transfer <b>ALL</b> pokemon with a <i>True Value</i> <= the value specified. This does override all "Keep" settings.<br/><br/>
