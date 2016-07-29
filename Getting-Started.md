@@ -1,0 +1,6 @@
+<h2><a name="features">Easy To Use!</a></h2>
+ - <a href="https://github.com/disdain13/PokeRoadie/releases" title="Download Pokemon Bot Release"/><b>Download the latest release.</b></a>
+ - Unzip to any directory
+ - <b>Notice</b> - By default transfers, evolution, and other advanced features are disabled. To enable these features checkout the <b>Configs\Settings.xml</b> file, as well as other files in that directory.
+ - <b>Google Auth</b> (default)<br/><b>Login to google and be sure Two-Step-Verification is turned off!</b> Then run PokeRoadie.exe - When you start the application, it will require you to log into google. There have been some reports of various authentication errors which we are still addressing. Please let us know if you experience issues by <a href="https://github.com/disdain13/PokeRoadie/issues" title="post an issue">posting an Issue</a>.
+ - <b>Ptc Auth</b><br/>Open <i>Configs\Settings.xml</i>. Change <b>AuthType</b> from "Google" to "Ptc". Replace value of <b>PtcUsername</b> and <b>PtcPassword</b> values with your login credentials from the PokemonGo site. Save the file, run PokeRoadie.exe<br/><br/>
