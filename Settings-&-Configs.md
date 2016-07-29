@@ -2,13 +2,11 @@ PokeRoadie is vastly configurable. The advanced features can currently be access
 <h3>Configs\Settings.xml</h3>
 The primary settings file where most configuration will be done. In a few cases, like Global Destinations and Recycling, you will go into other files.<br/><br/>
 
----
+ - <b>AuthType</b><br/>The type of login authentication for PokemonGo. Valid values are (default) <b>Google</b>, and <b>Ptc</b>.<br/><br/>
+
  - <b>Password</b><br/>Password for the account you want to login on.<br/><br/>
 
  - <b>Username</b><br/>Username for the account you want to login on.<br/><br/>
-
----
- - <b>AuthType</b><br/>The type of login authentication for PokemonGo. Valid values are (default) <b>Google</b>, and <b>Ptc</b>.<br/><br/>
 
  - <b>CatchPokemon</b><br/>Specifies if we should catch pokemon while traveling. Otherwise, only pokestops will be harvested.<br/><br/>
 
