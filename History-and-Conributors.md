@@ -14,7 +14,7 @@ In the beginning, There was a game which many felt the need to exploit and pilla
  was responsible for the console coloring which is still in place today!
 
 *[Spegeli](https://github.com/Spegeli/PokemoGoBot-GottaCatchEmAll/)*
- put in work to add new features. PokieRoadie was forked from his bot, and it is nice to start with a well done piece of code. 
+ forked Necronomicon's bot, and put in work to add new features. He started digging into configuration possibilities, and advanced logic. PokieRoadie was forked from his bot, and it is nice to start with a well done piece of code. 
 
 *[disdain13](https://github.com/disdain13/PokeRoadie/)*
 That's Me! I just found this fun, and decided to help out by throwing in my 2 cents. I forked it, but it will never be done. 
