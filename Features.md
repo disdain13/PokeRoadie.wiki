@@ -8,3 +8,4 @@
  - <b>Dynamic Speed</b><br />Dynamically Adjust speed between 2-55kmph based upon next waypoint distance, and the time to get there.<br />Randomize Speed slightly to present more realistic simulation.
  - <b>PokeBall Selector</b><br/> Will now substitute a slightly better/worse ball based on inventory availability.<br/>
  - <b>Settings Re-Write</b><br/> Have re-written the entire settings system to work out of the "Configs" directory.<br/>No longer using user specific settings stored in the AppData.<br/><br/>
+ - <b>Anti Soft Ban</b><br/> Detects "Soft Ban" through capture attempts and pokestop visits.<br/>Resolves the ban at a reasonable rate, usually lifted within 10 minutes (instead of 3 hours).<br/><br/>
