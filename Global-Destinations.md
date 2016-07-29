@@ -1,4 +1,12 @@
-PokeRoadie will grind the world for you, harvesting pokestops/pokemon at each <i>Global Destination</i> for <i>x</i> minutes. Enable <i>Global Destinations</i> by setting the <b>DestinationsEnabled</b> value to <i>true</i> in the <b>Configs\Settings.xml</b> file. The time spent at each destination can be configured by setting the <b>MinutesPerDestination</b> value in the <b>Configs\Settings.xml</b>. Destination locations can be configured through the <b>Configs\DestinationCoords.ini</b> file. In <b>Configs\DestinationCoords.ini</b>, each destination line should be in the following format:<br/><br/>
+PokeRoadie will grind the world for you, harvesting pokestops/pokemon at each <i>Global Destination</i> for <i>x</i> minutes. To enable this feature, you must do two things:<br/><br/>
+
+<h3>Enable It</h3>
+<b>Edit Configs\Settings.xml</b><br/>
+Enable <i>Global Destinations</i> by setting the <b>DestinationsEnabled</b> value to <i>true</i> in the in this file. The time spent at each destination can be configured by setting the <b>MinutesPerDestination</b> value in the here as well. <br/><br/>
+
+<h3>Tell It Where to Go</h3>
+<b>Edit Configs\DestinationCoords.ini</b><br/>
+Each destination line should be in the following format:<br/><br/>
 
 <b>latitude:longitude:altitude:name</b><br/><br/>
 For example, the following contents would lead you on a tour of Southern California:<br/><br/>
