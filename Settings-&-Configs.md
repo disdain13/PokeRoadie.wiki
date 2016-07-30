@@ -55,7 +55,7 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>MinutesPerDestination</b><br/>Only used if <b>DestinationsEnabled</b> setting is <i>true</i>. Specifies the number of minutes to explore each destination.<br/><br/>
 
- - <b>MoveWhenNoStops</b><br/>[Under Construction]<br/><br/>
+ - <b>MoveWhenNoStops</b><br/>Specifies if the player should wait around for pokestops to refresh, or move on to another <i>Global Destination</i>. Only applies when <i>Global Destinations</i> are active<br/><br/>
 
  - <b>NotTransferPokemonsThatCanEvolve</b><br/>[Under Construction]<br/><br/>
 
