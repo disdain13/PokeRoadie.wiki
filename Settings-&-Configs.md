@@ -3,7 +3,7 @@ PokeRoadie is vastly configurable. The advanced features can currently be access
 ---
 
 <h2>Settings.xml</h2>
-The primary settings file where most configuration will be done. In a few cases, like Global Destinations and Recycling, you will go into other files.<br/><br/>
+The primary settings file where most configuration will be done. In a few cases, like <a href="https://github.com/disdain13/PokeRoadie/wiki/Global-Destinations" title="read about this kewl feature">Global Destinations</a> and Recycling, you will go into other files.<br/><br/>
 
  - <b>AuthType</b><br/>The type of login authentication for PokemonGo. Valid values are (default) <b>Google</b>, and <b>Ptc</b>.<br/><br/>
 
@@ -23,7 +23,7 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>DestinationIndex</b><br/>The index number of the <i>Global Destination</i> the player is currently at.<br/><br/>
 
- - <b>DestinationsEnabled</b><br/>Specifies if <i>Global Destinations</i> are active. Harvest pokestops/pokemon at each <i>Global Destination</i> defined in the <b>Configs\DestinationCoords.ini</b> file. Each <i>Global Destination</i> can be harvested for a configurable number of minutes, defined by the <b>MinutesPerDestination</b> setting.<br/><br/>
+ - <b>DestinationsEnabled</b><br/>Specifies if <a href="https://github.com/disdain13/PokeRoadie/wiki/Global-Destinations" title="read about this kewl feature">Global Destinations</a> are active. Harvest pokestops/pokemon at each <i>Global Destination</i> defined in the <b>Configs\DestinationCoords.ini</b> file. Each <i>Global Destination</i> can be harvested for a configurable number of minutes, defined by the <b>MinutesPerDestination</b> setting.<br/><br/>
 
  - <b>DisplayAllPokemonInLog</b><br/>Display a complete pokemon list in periodacal statistics. <br/><br/>
 
@@ -39,9 +39,9 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>EvolvePokemon</b><br/>Enables automatic evolution of pokemon.<br/><br/>
 
- - <b>FlyingEnabled</b><br/>Enables fast-traveling between <i>Global Destinations</i>. Will travel at the speed specified in the <b>FlyingSpeed</b> setting.<br/><br/>
+ - <b>FlyingEnabled</b><br/>Enables fast-traveling between <a href="https://github.com/disdain13/PokeRoadie/wiki/Global-Destinations" title="what's that?">Global Destinations</a>. Will travel at the speed specified in the <b>FlyingSpeed</b> setting.<br/><br/>
 
- - <b>FlyingSpeed</b><br/>The base speed to travel between <i>Global Destinations</i> when <b>FlyingEnabled</b> settings is true.<br/><br/>
+ - <b>FlyingSpeed</b><br/>The base speed to travel between <a href="https://github.com/disdain13/PokeRoadie/wiki/Global-Destinations" title="you don't say">Global Destinations</a> when <b>FlyingEnabled</b> settings is true.<br/><br/>
 
  - <b>KeepAboveCP</b><br/>If a pokemon CP is => the value specified by this setting, it will NEVER be transferred. Setting this value to 0 will disable this filter.<br/><br/>
 
@@ -55,11 +55,11 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>MinutesPerDestination</b><br/>Only used if <b>DestinationsEnabled</b> setting is <i>true</i>. Specifies the number of minutes to explore each destination.<br/><br/>
 
- - <b>MoveWhenNoStops</b><br/>Specifies if the player should wait around for pokestops to refresh, or move on to another <i>Global Destination</i>. Only applies when <i>Global Destinations</i> are active<br/><br/>
+ - <b>MoveWhenNoStops</b><br/>Specifies if the player should wait around for pokestops to refresh, or move on to another <i>Global Destination</i>. Only applies when <a href="https://github.com/disdain13/PokeRoadie/wiki/Global-Destinations" title="really though...">Global Destinations</a> are active<br/><br/>
 
- - <b>NotTransferPokemonsThatCanEvolve</b><br/>[Under Construction]<br/><br/>
+ - <b>NotTransferPokemonsThatCanEvolve</b>Set to <i>true</i> if you DON'T want to transfer pokemon that can evolve.<br/><br/>
 
- - <b>PrioritizeStopsWithLures</b><br/>[Under Construction]<br/><br/>
+ - <b>PrioritizeStopsWithLures</b><br/>Set to <i>true</i> to visit pokestops with lures first, and bounce between them a bit.<br/><br/>
 
  - <b>TransferPokemon</b><br/>Enable automatic transfers based on value specified by the <b>PriorityType</b> setting.<br/><br/>
 
