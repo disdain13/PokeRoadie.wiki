@@ -53,6 +53,8 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>UsePokemonToNotCatchList</b><br/>Specifies if the <i>Configs\PokemonsNotToCatch.ini</i> file should be used to ignore specific pokemon. Pokemon listed in this file will be ignored during encounters.<br/><br/>
 
+ - <b>PokeBallBalancing</b><br/>If enabled, the bot will substitute a slightly better/worse ball based on inventory availability.<br/><br/>
+
  - <b>EvolvePokemon</b><br/>Enables automatic evolution of pokemon.<br/><br/>
 
  - <b>EvolvePriorityType</b><br/>Determines how to prioritize pokemon for evolution. The valid setting values are (default) <b>V</b> for <i>True Value</i>, <b>IV</b> for Perfection %, and <b>CP</b> for Combat Points.<br/><br/>
