@@ -87,7 +87,7 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>TransferTrimFatCount</b><br/>The number of pokemon to automatically transfer if your pokemon inventory becomes full. The pokemon will be decided based on your <b>TransferPriorityType</b> setting.<br/><br/>
 
- - <b>NotTransferPokemonsThatCanEvolve</b>Set to <i>true</i> if you DON'T want to transfer pokemon that can evolve.<br/><br/>
+ - <b>NotTransferPokemonsThatCanEvolve</b><br/>Set to <i>true</i> if you DON'T want to transfer pokemon that can evolve.<br/><br/>
 
  - <b>UseLuckyEggs</b><br/>Specifies if a Lucky Egg should be used when automatically evolving pokemon.<br/><br/>
 
