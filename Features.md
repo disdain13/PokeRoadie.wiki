@@ -8,9 +8,11 @@
 
  - <b>Global Destinations</b><br />Create a list of waypoints around the world.<br />Spend x minutes (60 by default) farming in each location.<br />Fly between global destinations at high speed (no catch).<br />Or, Drive to global destinations while catching!<br />Setup elaborate routes to hotspots everywhere!<br/>Manage destinations through the DestinationCoords.ini file.<br/><br/>
 
- - <b>PokeBall Selector</b><br/> Will substitute a slightly better/worse ball based on inventory availability.<br/>Will only use regular poke ball when pokemon are fleeing.<br/><br/>
+ - <b>PokeBall Substitution</b><br/> Will substitute a slightly better/worse ball based on inventory availability.<br/>Will only use regular poke ball when pokemon are fleeing. Can be disabled through the <b>PokeBallBalancing</b> setting.<br/><br/>
 
  - <b>Berry Usage</b><br/> Will not attempt to use berries when pokemon are fleeing.<br/><br/>
+
+ - <b>All Other Items</b><br/> Lucky Eggs, Incense, Potions, and Revives can all be setup for automatic usage.<br/><br/>
 
  - <b>Lure Awareness</b><br />Visit stops with lures first.<br />If there are multiple stops with lures, bounce back and forth a little.<br/>Destinations with lures will say "WITH LURE" after the name.<br/><br/>
 
@@ -25,3 +27,4 @@
  - <b>Settings Re-Write</b><br/> Have re-written the entire settings system to work out of the "Configs" directory.<br/>No longer using user specific settings stored in the AppData.<br/><br/>
 
  - <b>Transfer Re-Write</b><br/>More configurable transfer system.<br/>Resolved several long standing bugs.<br/><br/>
+
