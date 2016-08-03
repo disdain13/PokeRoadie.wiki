@@ -97,3 +97,6 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>DisplayRefreshMinutes</b><br/>The number of minutes between rendering the periodical statistics.<br/><br/>
 
+ - <b>AutoDeployAtTeamGyms</b><br/>If the bot comes across a gym for your team which has room in it, it will automatically deploy your strongest pokemon to it. It is suggested you turn on <b>UseRevives</b> and <b>UsePotions</b> when you have this setting on. This way, if you are defeated, everything will be ok, and your pokemon can be redeployed.<br/><br/>
+
+
