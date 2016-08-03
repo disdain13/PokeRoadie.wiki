@@ -65,7 +65,7 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>EvolveAboveV</b><br/>Will evolve pokemon above this <i>True Value</i>.<br/><br/>
 
- - <b>UsePokemonsToEvolveList</b><br/>Specifies if evolution is limited to only the pokemon types found in the <b>Configs\PokemonsToEvolveList.ini></b> file.<br/><br/>
+ - <b>UsePokemonsToEvolveList</b><br/>Specifies if evolution is limited to only the pokemon types found in the <b>Configs\PokemonsToEvolveList.ini</b> file.<br/><br/>
 
  - <b>TransferPokemon</b><br/>Enable automatic transfers based on value specified by the <b>PriorityType</b> setting.<br/><br/>
 
