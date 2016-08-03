@@ -4,6 +4,8 @@
 
  - <b>Anti Soft Ban</b><br/> Detects "Soft Ban" through capture attempts and pokestop visits.<br/>Resolves the ban at a reasonable rate, usually lifted within 10 minutes (instead of 3 hours).<br/><br/>
 
+ - <b>GPX Travel Paths</b><br/> Use a <b>.gpx</b> file to outline a path for the bot to follow. It will hit everything on the way.<br/><br/>
+
  - <b>Pokemon True Value</b><br/>Developed a new formula to calculate the <i>True Value</i> of pokemon.<br/><i>True Value</i> is based on CP, Perfect %, Level, Move Power, and Move Accuracy.<br/>The resulting number is 1-500, representing the <i>True Value</i> of the pokemon.<br/>Can now use value "V" in <b>PriorityType</b> setting to Transfer based on <i>True Value</i>.<br />Can set <b>KeepAboveV</b> setting to keep any pokemon equal to or above the specified <i>True Value</i>.<br/><br/>
 
  - <b>Global Destinations</b><br />Create a list of waypoints around the world.<br />Spend x minutes (60 by default) farming in each location.<br />Fly between global destinations at high speed (no catch).<br />Or, Drive to global destinations while catching!<br />Setup elaborate routes to hotspots everywhere!<br/>Manage destinations through the DestinationCoords.ini file.<br/><br/>
