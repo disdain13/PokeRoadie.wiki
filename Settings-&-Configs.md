@@ -81,9 +81,17 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>TransferBelowV</b><br/>Will transfer <b>ALL</b> pokemon with a <i>True Value</i> <= the value specified. This does override all "Keep" settings.<br/><br/>
 
+ - <b>TransferTrimFatCount</b><br/>The number of pokemon to automatically transfer if your pokemon inventory becomes full. The pokemon will be decided based on your <b>TransferPriorityType</b> setting.<br/><br/>
+
  - <b>KeepDuplicateAmount</b><br/>The acceptable number of each species to keep based on value specified by the <b>PriorityType</b> setting. The default value is 2.<br/><br/>
 
  - <b>UseLuckyEggs</b><br/>Specifies if a Lucky Egg should be used when automatically evolving pokemon.<br/><br/>
+
+ - <b>UseIncense</b><br/>Specifies if Incense should be used automatically.<br/><br/>
+
+ - <b>UseRevives</b><br/>Specifies if Revives should be used automatically.<br/><br/>
+
+ - <b>UsePotions</b><br/>Specifies if Potions should be used automatically.<br/><br/>
 
  - <b>UsePokemonToNotCatchList</b><br/>Specifies if the <i>Configs\PokemonsNotToCatch.ini</i> file should be used to ignore specific pokemon. Pokemon listed in this file will be ignored during encounters.<br/><br/>
 
