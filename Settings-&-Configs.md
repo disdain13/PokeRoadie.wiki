@@ -39,6 +39,16 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>EvolvePokemon</b><br/>Enables automatic evolution of pokemon.<br/><br/>
 
+ - <b>EvolvePriorityType</b><br/>Determines how to prioritize pokemon for evolution. The valid setting values are (default) <b>V</b> for <i>True Value</i>, <b>IV</b> for Perfection %, and <b>CP</b> for Combat Points.<br/><br/>
+
+ - <b>EvolveAboveCp</b><br/>Will evolve pokemon above this Cp.<br/><br/>
+
+ - <b>EvolveAboveIV</b><br/>Will evolve pokemon above this Perfection %.<br/><br/>
+
+ - <b>EvolveAboveV</b><br/>Will evolve pokemon above this <i>True Value</i>.<br/><br/>
+
+ - <b>UsePokemonsToEvolveList</b><br/>Specifies if evolution is limited to only the pokemon types found in the <b>Configs\PokemonsToEvolveList.ini></b> file.<br/><br/>
+
  - <b>FlyingEnabled</b><br/>Enables fast-traveling between <a href="https://github.com/disdain13/PokeRoadie/wiki/Global-Destinations" title="what's that?">Global Destinations</a>. Will travel at the speed specified in the <b>FlyingSpeed</b> setting.<br/><br/>
 
  - <b>FlyingSpeed</b><br/>The base speed to travel between <a href="https://github.com/disdain13/PokeRoadie/wiki/Global-Destinations" title="you don't say">Global Destinations</a> when <b>FlyingEnabled</b> settings is true.<br/><br/>
@@ -63,6 +73,8 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>TransferPokemon</b><br/>Enable automatic transfers based on value specified by the <b>PriorityType</b> setting.<br/><br/>
 
+ - <b>TransferPriorityType</b><br/>Determines how to prioritize pokemon for transfer. The valid setting values are (default) <b>V</b> for <i>True Value</i>, <b>IV</b> for Perfection %, and <b>CP</b> for Combat Points.<br/><br/>
+
  - <b>TransferBelowCp</b><br/>Will transfer <b>ALL</b> pokemon with a Cp <= the value specified. This does override all "Keep" settings.<br/><br/>
 
  - <b>TransferBelowIV</b><br/>Will transfer <b>ALL</b> pokemon with a Perfect % <= the value specified. This does override all "Keep" settings.<br/><br/>
@@ -79,4 +91,3 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>MaxSpeed</b><br/>The maximum speed (in kilometers per hour) your player will walk/drive when exploring a destination for pokestops and pokemon. Setting this above 80 usually results in pokemon fleeing during encounters.<br/><br/>
 
- - <b>PriorityType</b><br/>Determines how to prioritize pokemon for transfer and evolution. The valid setting values are (default) <b>V</b> for <i>True Value</i>, <b>IV</b> for Perfection %, and <b>CP</b> for Combat Points.<br/><br/>
