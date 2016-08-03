@@ -47,6 +47,8 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>MoveWhenNoStops</b><br/>Specifies if the player should wait around for pokestops to refresh, or move on to another <i>Global Destination</i>. Only applies when <a href="https://github.com/disdain13/PokeRoadie/wiki/Global-Destinations" title="really though...">Global Destinations</a> are active<br/><br/>
 
+ - <b>VisitPokestops</b><br/>Specifies if the bot should visit pokestops.<br/><br/>
+
  - <b>CatchPokemon</b><br/>Specifies if we should catch pokemon while traveling. Otherwise, only pokestops will be harvested.<br/><br/>
 
  - <b>UsePokemonToNotCatchList</b><br/>Specifies if the <i>Configs\PokemonsNotToCatch.ini</i> file should be used to ignore specific pokemon. Pokemon listed in this file will be ignored during encounters.<br/><br/>
@@ -97,6 +99,8 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>DisplayRefreshMinutes</b><br/>The number of minutes between rendering the periodical statistics.<br/><br/>
 
- - <b>AutoDeployAtTeamGyms</b><br/>If the bot comes across a gym for your team which has room in it, it will automatically deploy your strongest pokemon to it. It is suggested you turn on <b>UseRevives</b> and <b>UsePotions</b> when you have this setting on. This way, if you are defeated, everything will be ok, and your pokemon can be redeployed.<br/><br/>
+ - <b>VisitGyms</b><br/>Specifies if the bot should visit gyms.<br/><br/>
+
+ - <b>AutoDeployAtTeamGyms</b><br/>If the bot comes across a gym for your team which has room in it, it will automatically deploy your strongest pokemon to it. It is suggested you turn on <b>UseRevives</b> and <b>UsePotions</b> when you have this setting on. This way, if you are defeated, everything will be ok, and your pokemon can be redeployed. The <b>VisitGyms</b> setting must be true for this.<br/><br/>
 
 
