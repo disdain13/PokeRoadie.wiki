@@ -11,31 +11,45 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>Password</b><br/>Password for the account you want to login with. This is used for both Google and Ptc.<br/><br/>
 
- - <b>CatchPokemon</b><br/>Specifies if we should catch pokemon while traveling. Otherwise, only pokestops will be harvested.<br/><br/>
-
- - <b>CatchWhileFlying</b><br/>Specifies if we should catch pokemon while flying. This is not suggested because you will waste pokeballs. Once moving beyond 75 kph, most encounters will result in the creature Fleeing immediately.<br/><br/>
-
  - <b>CurrentAltitude</b><br/>The current altitude of the player.<br/><br/>
 
  - <b>CurrentLatitude</b><br/>The current latitude of the player.<br/><br/>
 
  - <b>CurrentLongitude</b><br/>The current longitude of the player.<br/><br/>
 
- - <b>DestinationIndex</b><br/>The index number of the <i>Global Destination</i> the player is currently at.<br/><br/>
+ - <b>MaxDistance</b><br/>The maximum radius in meters to explore around your current destination.<br/><br/>
 
- - <b>DestinationsEnabled</b><br/>Specifies if <a href="https://github.com/disdain13/PokeRoadie/wiki/Global-Destinations" title="read about this kewl feature">Global Destinations</a> are active. Harvest pokestops/pokemon at each <i>Global Destination</i> defined in the <b>Configs\DestinationCoords.ini</b> file. Each <i>Global Destination</i> can be harvested for a configurable number of minutes, defined by the <b>MinutesPerDestination</b> setting.<br/><br/>
+ - <b>MinSpeed</b><br/>The minimum speed (in kilometers per hour) your player will walk/drive when exploring a destination for pokestops and pokemon.<br/><br/>
 
- - <b>DisplayAllPokemonInLog</b><br/>Display a complete pokemon list in periodacal statistics. <br/><br/>
+ - <b>MaxSpeed</b><br/>The maximum speed (in kilometers per hour) your player will walk/drive when exploring a destination for pokestops and pokemon. Setting this above 80 usually results in pokemon fleeing during encounters.<br/><br/>
 
- - <b>DisplayRefreshMinutes</b><br/>The number of minutes between rendering the periodical statistics.<br/><br/>
+ - <b>MaxSecondsBetweenStops</b><br/>When a destination is going to take a while to get to, it helps to speed up. This setting gives it a number to shoot for. It is used with the <b>MinSpeed</b> and <b>MaxSpeed</b> settings, to calculate how fast to go.<br/><br/>
 
  - <b>EnableSpeedAdjustment</b><br/>When enabled, the program will attempt to reduce travel time below the seconds specified in the <b>MaxSecondsBetweenStops</b> setting, by increasing the travel speed until it hits the value specified in the <b>MaxSpeed</b> setting.<br/><br/>
 
  - <b>EnableSpeedRandomizer</b><br/>When enabled, speed will be randomly adjusted up to 3kph. This provides a more realistic simulation.<br/><br/>
 
- - <b>EvolveOnlyPokemonAboveIV</b><br/>Evolve pokemon with a IV (Perfect %) equal to this or above.<br/><br/>
+ - <b>PrioritizeStopsWithLures</b><br/>Set to <i>true</i> to visit pokestops with lures first, and bounce between them a bit.<br/><br/>
 
- - <b>EvolveOnlyPokemonAboveIVValue</b><br/>Specifies if evolution is based on IV (Perfect %). If enabled, only pokemon with an IV equal to or above the value specified in <b>EvolveOnlyPokemonAboveIV</b> will be considered.<br/><br/>
+ - <b>FlyingEnabled</b><br/>Enables fast-traveling between <a href="https://github.com/disdain13/PokeRoadie/wiki/Global-Destinations" title="what's that?">Global Destinations</a>. Will travel at the speed specified in the <b>FlyingSpeed</b> setting.<br/><br/>
+
+ - <b>FlyingSpeed</b><br/>The base speed to travel between <a href="https://github.com/disdain13/PokeRoadie/wiki/Global-Destinations" title="you don't say">Global Destinations</a> when <b>FlyingEnabled</b> settings is true.<br/><br/>
+
+ - <b>PingStopsWhileFlying</b><br/>Specifies if we should attempt to dive bomb and collect pokestops while flying. Obviously, not a good idea on many levels.<br/><br/>
+
+ - <b>FlyLikeCaptKirk</b><br/>Wouldn't it be nice to just mean yourself anywhere you want to go, instead of traveling? Well, that is exactly what this setting does. You will get soft banned, use at your own risk.<br/><br/>
+
+ - <b>DestinationsEnabled</b><br/>Specifies if <a href="https://github.com/disdain13/PokeRoadie/wiki/Global-Destinations" title="read about this kewl feature">Global Destinations</a> are active. Harvest pokestops/pokemon at each <i>Global Destination</i> defined in the <b>Configs\DestinationCoords.ini</b> file. Each <i>Global Destination</i> can be harvested for a configurable number of minutes, defined by the <b>MinutesPerDestination</b> setting.<br/><br/>
+
+ - <b>DestinationIndex</b><br/>The index number of the <i>Global Destination</i> the player is currently at.<br/><br/>
+
+ - <b>MinutesPerDestination</b><br/>Only used if <b>DestinationsEnabled</b> setting is <i>true</i>. Specifies the number of minutes to explore each destination.<br/><br/>
+
+ - <b>MoveWhenNoStops</b><br/>Specifies if the player should wait around for pokestops to refresh, or move on to another <i>Global Destination</i>. Only applies when <a href="https://github.com/disdain13/PokeRoadie/wiki/Global-Destinations" title="really though...">Global Destinations</a> are active<br/><br/>
+
+ - <b>CatchPokemon</b><br/>Specifies if we should catch pokemon while traveling. Otherwise, only pokestops will be harvested.<br/><br/>
+
+ - <b>UsePokemonToNotCatchList</b><br/>Specifies if the <i>Configs\PokemonsNotToCatch.ini</i> file should be used to ignore specific pokemon. Pokemon listed in this file will be ignored during encounters.<br/><br/>
 
  - <b>EvolvePokemon</b><br/>Enables automatic evolution of pokemon.<br/><br/>
 
@@ -49,31 +63,17 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>UsePokemonsToEvolveList</b><br/>Specifies if evolution is limited to only the pokemon types found in the <b>Configs\PokemonsToEvolveList.ini></b> file.<br/><br/>
 
- - <b>FlyingEnabled</b><br/>Enables fast-traveling between <a href="https://github.com/disdain13/PokeRoadie/wiki/Global-Destinations" title="what's that?">Global Destinations</a>. Will travel at the speed specified in the <b>FlyingSpeed</b> setting.<br/><br/>
+ - <b>TransferPokemon</b><br/>Enable automatic transfers based on value specified by the <b>PriorityType</b> setting.<br/><br/>
 
- - <b>FlyingSpeed</b><br/>The base speed to travel between <a href="https://github.com/disdain13/PokeRoadie/wiki/Global-Destinations" title="you don't say">Global Destinations</a> when <b>FlyingEnabled</b> settings is true.<br/><br/>
+ - <b>TransferPriorityType</b><br/>Determines how to prioritize pokemon for transfer. The valid setting values are (default) <b>V</b> for <i>True Value</i>, <b>IV</b> for Perfection %, and <b>CP</b> for Combat Points.<br/><br/>
+
+ - <b>KeepDuplicateAmount</b><br/>The acceptable number of each species to keep based on value specified by the <b>PriorityType</b> setting. The default value is 2.<br/><br/>
 
  - <b>KeepAboveCP</b><br/>If a pokemon CP is => the value specified by this setting, it will NEVER be transferred. Setting this value to 0 will disable this filter.<br/><br/>
 
  - <b>KeepAboveIV</b><br/>If a pokemon IV (Perfect %) is => the value specified by this setting, it will NEVER be transferred. Setting this value to 0 will disable this filter.<br/><br/>
 
  - <b>KeepAboveV</b><br/>If a pokemon V (<i>True Value</i>) is => the value specified by this setting, it will NEVER be transferred. Setting this value to 0 will disable this filter.<br/><br/>
-
- - <b>MaxSecondsBetweenStops</b><br/>When a destination is going to take a while to get to, it helps to speed up. This setting gives it a number to shoot for. It is used with the <b>MinSpeed</b> and <b>MaxSpeed</b> settings, to calculate how fast to go.<br/><br/>
-
- - <b>MaxDistance</b><br/>The maximum radius in meters to explore around your current destination.<br/><br/>
-
- - <b>MinutesPerDestination</b><br/>Only used if <b>DestinationsEnabled</b> setting is <i>true</i>. Specifies the number of minutes to explore each destination.<br/><br/>
-
- - <b>MoveWhenNoStops</b><br/>Specifies if the player should wait around for pokestops to refresh, or move on to another <i>Global Destination</i>. Only applies when <a href="https://github.com/disdain13/PokeRoadie/wiki/Global-Destinations" title="really though...">Global Destinations</a> are active<br/><br/>
-
- - <b>NotTransferPokemonsThatCanEvolve</b>Set to <i>true</i> if you DON'T want to transfer pokemon that can evolve.<br/><br/>
-
- - <b>PrioritizeStopsWithLures</b><br/>Set to <i>true</i> to visit pokestops with lures first, and bounce between them a bit.<br/><br/>
-
- - <b>TransferPokemon</b><br/>Enable automatic transfers based on value specified by the <b>PriorityType</b> setting.<br/><br/>
-
- - <b>TransferPriorityType</b><br/>Determines how to prioritize pokemon for transfer. The valid setting values are (default) <b>V</b> for <i>True Value</i>, <b>IV</b> for Perfection %, and <b>CP</b> for Combat Points.<br/><br/>
 
  - <b>TransferBelowCp</b><br/>Will transfer <b>ALL</b> pokemon with a Cp <= the value specified. This does override all "Keep" settings.<br/><br/>
 
@@ -83,7 +83,7 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>TransferTrimFatCount</b><br/>The number of pokemon to automatically transfer if your pokemon inventory becomes full. The pokemon will be decided based on your <b>TransferPriorityType</b> setting.<br/><br/>
 
- - <b>KeepDuplicateAmount</b><br/>The acceptable number of each species to keep based on value specified by the <b>PriorityType</b> setting. The default value is 2.<br/><br/>
+ - <b>NotTransferPokemonsThatCanEvolve</b>Set to <i>true</i> if you DON'T want to transfer pokemon that can evolve.<br/><br/>
 
  - <b>UseLuckyEggs</b><br/>Specifies if a Lucky Egg should be used when automatically evolving pokemon.<br/><br/>
 
@@ -93,9 +93,7 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>UsePotions</b><br/>Specifies if Potions should be used automatically.<br/><br/>
 
- - <b>UsePokemonToNotCatchList</b><br/>Specifies if the <i>Configs\PokemonsNotToCatch.ini</i> file should be used to ignore specific pokemon. Pokemon listed in this file will be ignored during encounters.<br/><br/>
+ - <b>DisplayAllPokemonInLog</b><br/>Display a complete pokemon list in periodacal statistics. <br/><br/>
 
- - <b>MinSpeed</b><br/>The minimum speed (in kilometers per hour) your player will walk/drive when exploring a destination for pokestops and pokemon.<br/><br/>
-
- - <b>MaxSpeed</b><br/>The maximum speed (in kilometers per hour) your player will walk/drive when exploring a destination for pokestops and pokemon. Setting this above 80 usually results in pokemon fleeing during encounters.<br/><br/>
+ - <b>DisplayRefreshMinutes</b><br/>The number of minutes between rendering the periodical statistics.<br/><br/>
 
