@@ -11,6 +11,7 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>Password</b><br/>Password for the account you want to login with. This is used for both Google and Ptc.<br/><br/>
 
+ - <b>WaitOnStart</b><br/>Sick of that pesky 15 second delay at the start of this program. That is what this little buddy is for.<br/><br/>
  - <b>CurrentAltitude</b><br/>The current altitude of the player.<br/><br/>
 
  - <b>CurrentLatitude</b><br/>The current latitude of the player.<br/><br/>
@@ -37,7 +38,7 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>PingStopsWhileFlying</b><br/>Specifies if we should attempt to dive bomb and collect pokestops while flying. Obviously, not a good idea on many levels.<br/><br/>
 
- - <b>FlyLikeCaptKirk</b><br/>Wouldn't it be nice to just mean yourself anywhere you want to go, instead of traveling? Well, that is exactly what this setting does. You will get soft banned, use at your own risk.<br/><br/>
+ - <b>FlyLikeCaptKirk</b><br/>Wouldn't it be nice to just beam yourself anywhere you want to go, instead of traveling? Well, that is exactly what this setting does. You will get soft banned, use at your own risk.<br/><br/>
 
  - <b>DestinationsEnabled</b><br/>Specifies if <a href="https://github.com/disdain13/PokeRoadie/wiki/Global-Destinations" title="read about this kewl feature">Global Destinations</a> are active. Harvest pokestops/pokemon at each <i>Global Destination</i> defined in the <b>Configs\DestinationCoords.ini</b> file. Each <i>Global Destination</i> can be harvested for a configurable number of minutes, defined by the <b>MinutesPerDestination</b> setting.<br/><br/>
 
@@ -55,15 +56,33 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>PokeBallBalancing</b><br/>If enabled, the bot will substitute a slightly better/worse ball based on inventory availability.<br/><br/>
 
+ - <b>PowerUpPokemon</b><br/>Enables automatic power-up of pokemon.<br/><br/>
+
+ - <b>PowerUpPriorityType</b><br/>Determines how to prioritize pokemon for power-up. The valid setting values are (default) <b>V</b> for <i>True Value</i>, <b>IV</b> for Perfection %, and <b>CP</b> for Combat Points.<br/><br/>
+
+ - <b>PowerUpAboveCp</b><br/>Will power-up pokemon above this Cp. Setting this value to 0 (default), will turn off this feature.<br/><br/>
+
+ - <b>PowerUpAboveIV</b><br/>Will power-up pokemon above this Perfection %. Setting this value to 0 (default), will turn off this feature.<br/><br/>
+
+ - <b>PowerUpAboveV</b><br/>Will power-up pokemon above this <i>True Value</i>. Setting this value to 0 (default), will turn off this feature.<br/><br/>
+
+ - <b>MinStarDustForPowerUps</b><br/>Power-Ups will not occur unless this amount of stardust is reached.<br/><br/>
+
+ - <b>MinCandyForPowerUps</b><br/>Power-Ups will not be available until this amount of pokemon type specific candy is collected.<br/><br/>
+
+ - <b>MaxPowerUpsPerRound</b><br/>Specifies the total number of power-ups it can do per iteration. This allows players to power up their top X.<br/><br/>
+
+ - <b>UsePokemonsToPowerUpList</b><br/>Specifies if power-up is limited to only the pokemon types found in the <b>Configs\PokemonsToPowerUpList.ini</b> file.<br/><br/>
+
  - <b>EvolvePokemon</b><br/>Enables automatic evolution of pokemon.<br/><br/>
 
  - <b>EvolvePriorityType</b><br/>Determines how to prioritize pokemon for evolution. The valid setting values are (default) <b>V</b> for <i>True Value</i>, <b>IV</b> for Perfection %, and <b>CP</b> for Combat Points.<br/><br/>
 
- - <b>EvolveAboveCp</b><br/>Will evolve pokemon above this Cp.<br/><br/>
+ - <b>EvolveAboveCp</b><br/>Will evolve pokemon above this Cp. Setting this value to 0 (default), will turn off this feature.<br/><br/>
 
- - <b>EvolveAboveIV</b><br/>Will evolve pokemon above this Perfection %.<br/><br/>
+ - <b>EvolveAboveIV</b><br/>Will evolve pokemon above this Perfection %. Setting this value to 0 (default), will turn off this feature.<br/><br/>
 
- - <b>EvolveAboveV</b><br/>Will evolve pokemon above this <i>True Value</i>.<br/><br/>
+ - <b>EvolveAboveV</b><br/>Will evolve pokemon above this <i>True Value</i>. Setting this value to 0 (default), will turn off this feature.<br/><br/>
 
  - <b>UsePokemonsToEvolveList</b><br/>Specifies if evolution is limited to only the pokemon types found in the <b>Configs\PokemonsToEvolveList.ini</b> file.<br/><br/>
 
@@ -73,19 +92,19 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>KeepDuplicateAmount</b><br/>The acceptable number of each species to keep based on value specified by the <b>PriorityType</b> setting. The default value is 2.<br/><br/>
 
- - <b>KeepAboveCP</b><br/>If a pokemon CP is => the value specified by this setting, it will NEVER be transferred. Setting this value to 0 will disable this filter.<br/><br/>
+ - <b>KeepAboveCP</b><br/>If a pokemon CP is => the value specified by this setting, it will NEVER be transferred.  Setting this value to 0 (default), will turn off this feature.<br/><br/>
 
- - <b>KeepAboveIV</b><br/>If a pokemon IV (Perfect %) is => the value specified by this setting, it will NEVER be transferred. Setting this value to 0 will disable this filter.<br/><br/>
+ - <b>KeepAboveIV</b><br/>If a pokemon IV (Perfect %) is => the value specified by this setting, it will NEVER be transferred. Setting this value to 0 (default), will turn off this feature.<br/><br/>
 
- - <b>KeepAboveV</b><br/>If a pokemon V (<i>True Value</i>) is => the value specified by this setting, it will NEVER be transferred. Setting this value to 0 will disable this filter.<br/><br/>
+ - <b>KeepAboveV</b><br/>If a pokemon V (<i>True Value</i>) is => the value specified by this setting, it will NEVER be transferred. Setting this value to 0 (default), will turn off this feature.<br/><br/>
 
- - <b>TransferBelowCp</b><br/>Will transfer <b>ALL</b> pokemon with a Cp <= the value specified. This does override all "Keep" settings.<br/><br/>
+ - <b>TransferBelowCp</b><br/>Will transfer <b>ALL</b> pokemon with a Cp <= the value specified. This does override all "Keep" settings. Setting this value to 0 (default), will turn off this feature.<br/><br/>
 
- - <b>TransferBelowIV</b><br/>Will transfer <b>ALL</b> pokemon with a Perfect % <= the value specified. This does override all "Keep" settings.<br/><br/>
+ - <b>TransferBelowIV</b><br/>Will transfer <b>ALL</b> pokemon with a Perfect % <= the value specified. This does override all "Keep" settings. Setting this value to 0 (default), will turn off this feature.<br/><br/>
 
- - <b>TransferBelowV</b><br/>Will transfer <b>ALL</b> pokemon with a <i>True Value</i> <= the value specified. This does override all "Keep" settings.<br/><br/>
+ - <b>TransferBelowV</b><br/>Will transfer <b>ALL</b> pokemon with a <i>True Value</i> <= the value specified. This does override all "Keep" settings. Setting this value to 0 (default), will turn off this feature.<br/><br/>
 
- - <b>TransferTrimFatCount</b><br/>The number of pokemon to automatically transfer if your pokemon inventory becomes full. The pokemon will be decided based on your <b>TransferPriorityType</b> setting.<br/><br/>
+ - <b>TransferTrimFatCount</b><br/>The number of pokemon to automatically transfer if your pokemon inventory becomes full. The pokemon will be decided based on your <b>TransferPriorityType</b> setting. Setting this value to 0 (default), will turn off this feature.<br/><br/>
 
  - <b>NotTransferPokemonsThatCanEvolve</b><br/>Set to <i>true</i> if you DON'T want to transfer pokemon that can evolve.<br/><br/>
 
@@ -97,12 +116,16 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>UsePotions</b><br/>Specifies if Potions should be used automatically.<br/><br/>
 
+ - <b>UseEggIncubators</b><br/>Specifies if eggs should be automatically loaded into incubators. It will select the best available incubator for each egg.<br/><br/>
+
  - <b>DisplayAllPokemonInLog</b><br/>Display a complete pokemon list in periodacal statistics. <br/><br/>
 
  - <b>DisplayRefreshMinutes</b><br/>The number of minutes between rendering the periodical statistics.<br/><br/>
 
  - <b>VisitGyms</b><br/>Specifies if the bot should visit gyms.<br/><br/>
 
- - <b>AutoDeployAtTeamGyms</b><br/>If the bot comes across a gym for your team which has room in it, it will automatically deploy your strongest pokemon to it. It is suggested you turn on <b>UseRevives</b> and <b>UsePotions</b> when you have this setting on. This way, if you are defeated, everything will be ok, and your pokemon can be redeployed. The <b>VisitGyms</b> setting must be true for this.<br/><br/>
+ - <b>AutoDeployAtTeamGyms</b><br/>If the bot comes across a gym for your team, which has room in it, it will automatically deploy your strongest pokemon to it. It is suggested you turn on <b>UseRevives</b> and <b>UsePotions</b> when you have this setting on. This way, if you are defeated, everything will be ok, and your pokemon can be redeployed. The <b>VisitGyms</b> setting must be true for this. Note: We will not be automating gym battles in any form. This may be the only gym related feature released, so it may not be worth the time of turning on <b>VisitGyms</b> setting. However, my argument for this single feature is that it is non-combative, and happens rarely. Through my testing, it would happen once or twice a day at most. In other words, we are not tipping the scales by filling an empty spot at the gym when we happen to come across one.<br/><br/>
+
+
 
 
