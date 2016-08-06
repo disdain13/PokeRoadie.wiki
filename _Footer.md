@@ -1,1 +1,0 @@
-<img src="https://github.com/disdain13/PokeRoadie/blob/master/marketing//PokeRoadie_Pokemon_Bot_Logo_Small.png?raw=true" alt="PokeRoadie_Pokemon_Bot_Logo_Small.png" title="PokeRoadie PokemonGo Bot"/>
