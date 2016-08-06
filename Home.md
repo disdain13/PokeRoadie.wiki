@@ -1,4 +1,4 @@
-<p><img src="/marketing/PokeRoadie_Pokemon_Bot_Logo_Small.png" alt="PokeRoadie_Pokemon_Bot_Logo_Small.png" title="PokeRoadie PokemonGo Bot"/></p>
+<p><img src="https://github.com/disdain13/PokeRoadie/tree/master/marketing/PokeRoadie_Pokemon_Bot_Logo_Small.png" alt="PokeRoadie_Pokemon_Bot_Logo_Small.png" title="PokeRoadie PokemonGo Bot"/></p>
 ###Welcome to the Wiki
 
 Here you will find all kinds of useful information about features, settings, and usage. 
