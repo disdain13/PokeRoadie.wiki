@@ -30,3 +30,5 @@
 
  - <b>Transfer Re-Write</b><br/>More configurable transfer system.<br/>Resolved several long standing bugs.<br/><br/>
 
+ - <b>Power-Up System - New!</b><br/>Automatically power-up pokemon using the same methodology as our Evolution and Transfer systems work.<br/><br/>
+
