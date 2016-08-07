@@ -1,2 +1,3 @@
-<img src="https://github.com/disdain13/PokeRoadie/blob/master/marketing/PokemonGo_Bot_Screenshot_2.png?raw=true" alt="PokemonGo_Bot_Screenshot_2.png" title="PokeRoadie PokemonGo Bot"><br/><br/>
-<img src="https://github.com/disdain13/PokeRoadie/blob/master/marketing/PokemonGo_Bot_Screenshot_1.png?raw=true" alt="PokemonGo_Bot_Screenshot_1.png" title="PokeRoadie PokemonGo Bot"><br/><br/>
+<img src="https://github.com/disdain13/PokeRoadie/blob/master/marketing/PokemonGo_Bot_Screenshot_2.png?raw=true" alt="PokemonGo_Bot_Screenshot_2.png" title="PokemonGo Bot"><br/><br/>
+<img src="https://github.com/disdain13/PokeRoadie/blob/master/marketing/PokemonGo_Bot_Screenshot_1.png?raw=true" alt="PokemonGo_Bot_Screenshot_1.png" title="Pokemon Go Bot"><br/><br/>
+<img src="https://github.com/disdain13/PokeRoadie/blob/master/marketing/PokemonGo_Bot_Screenshot_3.png?raw=true" alt="PokemonGo_Bot_Screenshot_3.png" title="PokeRoadie Pokemon Go Bot"><br/><br/>
