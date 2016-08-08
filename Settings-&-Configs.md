@@ -124,7 +124,42 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>VisitGyms</b><br/>Specifies if the bot should visit gyms.<br/><br/>
 
- - <b>AutoDeployAtTeamGyms</b><br/>If the bot comes across a gym for your team, which has room in it, it will automatically deploy your strongest pokemon to it. It is suggested you turn on <b>UseRevives</b> and <b>UsePotions</b> when you have this setting on. This way, if you are defeated, everything will be ok, and your pokemon can be redeployed. The <b>VisitGyms</b> setting must be true for this. Note: We will not be automating gym battles in any form. This may be the only gym related feature released, so it may not be worth the time of turning on <b>VisitGyms</b> setting. However, my argument for this single feature is that it is non-combative, and happens rarely. Through my testing, it would happen once or twice a day at most. In other words, we are not tipping the scales by filling an empty spot at the gym when we happen to come across one.<br/><br/>
+ - <b>AutoDeployAtTeamGyms</b><br/>If the bot comes across a gym for your team, which has room in it, it will automatically deploy your strongest pokemon to it. It is suggested you turn on <b>UseRevives</b> and <b>UsePotions</b> when you have this setting on. This way, if you are defeated, everything will be ok, and your pokemon can be redeployed. The <b>VisitGyms</b> setting must be true for this. Note: We will not be automating gym battles in any form. This may be the only gym related feature released, so it may not be worth the time of turning on <b>VisitGyms</b> setting. However, my argument for this single feature is that it is non-combative, and happens rarely. Through my testing, it would happen once or twice a day at most. In other words, we are not tipping the scales by filling an empty spot at the gym when we happen to come across one.<br/><br/><br/>
+
+<h2>ConfigItemList.ini</h2><hr>
+This file contains settings for automatic inventory management. While farming, your item inventory will grow out of control, and less important items will need to be discarded in order to make room for items you really want. This file specifies each item type in the game, and the maximum number to keep within the your item inventory. If your inventory of a specific item goes above the specified amount, then anything in excess will be discarded. The default configuration for this file looks like this:
+
+ItemUnknown 0
+ItemPokeBall 50
+ItemGreatBall 75
+ItemUltraBall 75
+ItemMasterBall 100
+ItemPotion 30
+ItemSuperPotion 50
+ItemHyperPotion 75
+ItemMaxPotion 100
+ItemRevive 25
+ItemMaxRevive 50
+ItemLuckyEgg 200
+ItemIncenseOrdinary 100
+ItemIncenseSpicy 100
+ItemIncenseCool 100
+ItemIncenseFloral 100
+ItemTroyDisk 100
+ItemXAttack 100
+ItemXDefense 100
+ItemXMiracle 100
+ItemRazzBerry 50
+ItemBlukBerry 10
+ItemNanabBerry 10
+ItemWeparBerry 30
+ItemPinapBerry 30
+ItemSpecialCamera 100
+ItemIncubatorBasicUnlimited 100
+ItemIncubatorBasic 100
+ItemPokemonStorageUpgrade 100
+ItemItemStorageUpgrade 100
+
 
 
 
