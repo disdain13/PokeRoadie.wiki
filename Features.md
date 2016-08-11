@@ -16,7 +16,7 @@
 
  - <b>All Other Items</b><br/> Lucky Eggs, Incense, Potions, and Revives can all be setup for automatic usage.<br/><br/>
 
- - <b>Lure Awareness</b><br />Visit stops with lures first.<br />If there are multiple stops with lures, bounce back and forth a little.<br/>Destinations with lures will say "WITH LURE" after the name.<br/><br/>
+ - <b>Lure Awareness</b><br />Visit stops with lures first.<br />If there are multiple stops with lures, bounce back and forth a little.<br/>Destinations with lures will say "WITH LURE" after the name.<br />Capture lure pokemon!<br/><br/>
 
  - <b>Statistics every x minutes</b><br />Detailed Pokemon stats.<br />Detailed Destination stats.<br />Ability to log all Pokemon.<br />Detailed Inventory Stats.<br/><br/>
 
@@ -24,11 +24,13 @@
 
  - <b>PokeBall Selector</b><br/> Will now substitute a slightly better/worse ball based on inventory availability.<br/><br/>
 
- - <b>Pokemon Moves Imported</b><br/>All the pokemon move/attack/status information imported.<br/>Used in NEW <i>True Value</i> calculations for determining the value of a pokemon.<br/><br/>
+ - <b>Pokemon Moves Imported</b><br/>All the pokemon move/attack/status information imported.<br/>Used in NEW <i>True Value</i> calculations for determining the value of a pokemon.<br/>Uses 5 points of interest for calculating pokemon value, will be extended to 8 in the near future.<br/><br/>
 
  - <b>Settings Re-Write</b><br/> Have re-written the entire settings system to work out of the "Configs" directory.<br/>No longer using user specific settings stored in the AppData.<br/><br/>
 
  - <b>Transfer Re-Write</b><br/>More configurable transfer system.<br/>Resolved several long standing bugs.<br/><br/>
 
- - <b>Power-Up System - New!</b><br/>Automatically power-up pokemon using the same methodology as our Evolution and Transfer systems work.<br/><br/>
+ - <b>Evolution Re-Write</b><br/>More configurable evolution system.<br/><br/>
+
+ - <b>Power-Up System - New!</b><br/>Automatically power-up pokemon using the same methodology as our Evolution and Transfer systems.<br/><br/>
 
