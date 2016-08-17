@@ -5,5 +5,5 @@ PokeRoadie is an extremely easy-to-use bot for automating gameplay on PokemonGo.
 </p>
 
 ### Need help?<p>
-Join our public channel @ https://discord.gg/EZ3MNWT
+Join our Discord server @ https://discord.gg/EZ3MNWT
 </p>
