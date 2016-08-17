@@ -152,9 +152,9 @@ The primary settings file where most configuration will be done. In a few cases,
   melrose-s9<br/>
   yureka<br/>
   note3<br/>
-  galaxy-tab-s84<br/><br/><br/>
+  galaxy-tab-s84<br/><br/><hr>
 
-<h2>ConfigItemList.ini</h2><hr>
+<h2>ConfigItemList.ini</h2>
 This file contains settings for automatic inventory management. While farming, your item inventory will grow out of control, and less important items will need to be discarded in order to make room for items you really want. This file specifies each item type in the game, and the maximum number to keep within your item inventory. If your inventory of a specific item goes above the specified amount, then anything in excess will be discarded. The default configuration for this file looks like this:<br/><br/>
 
 ItemUnknown 0<br/>
@@ -186,23 +186,23 @@ ItemSpecialCamera 100<br/>
 ItemIncubatorBasicUnlimited 100<br/>
 ItemIncubatorBasic 100<br/>
 ItemPokemonStorageUpgrade 100<br/>
-ItemItemStorageUpgrade 100<br/><br/><br/>
+ItemItemStorageUpgrade 100<br/><br/><hr>
 
-<h2>DestinationCoords.ini</h2><hr>
+<h2>DestinationCoords.ini</h2>
 This file contains a list of coordinates for the bot to travel to under the <b>DestinationsEnabled</b> setting. The default list for this file looks like this:<br/><br/>
 
 34.0114062:-118.495009:18.82:California, Santa Monica Beach<br/>
 33.9852255:-118.4716024:18.31:California, Venice Beach<br/>
-33.9799683:-118.4615049:17.35:California, Marina Del Ray<br/><br/><br/>
+33.9799683:-118.4615049:17.35:California, Marina Del Ray<br/><br/><hr>
 
-<h2>PokemonsNotToCatch.ini</h2><hr>
+<h2>PokemonsNotToCatch.ini</h2>
 This file contains a list for Pokemon to not be caught under the <b>UsePokemonToNotCatchList</b> setting. The default list for this file looks like this:<br/><br/>
 
 Zubat<br/>
 Pidgey<br/>
-Rattata<br/><br/><br/>
+Rattata<br/><br/><hr>
 
-<h2>PokemonsNotToTransfer.ini</h2><hr>
+<h2>PokemonsNotToTransfer.ini</h2>
 This file contains a list for Pokemon to not be transferred under the <b>TransferPokemon</b> setting. The default list for this file looks like this:<br/><br/>
 
 Aerodactyl<br/>
@@ -224,9 +224,9 @@ Raichu<br/>
 Snorlax<br/>
 Tauros<br/>
 Victreebel<br/>
-Zapdos<br/><br/><br/>
+Zapdos<br/><br/><hr>
 
-<h2>PokemonsToEvolve.ini</h2><hr>
+<h2>PokemonsToEvolve.ini</h2>
 This file contains a list for Pokemon to evolve under the <b>UsePokemonsToEvolveList</b> setting. The default list for this file looks like this:<br/><br/>
 
 Abra<br/>
@@ -248,9 +248,9 @@ Pikachu<br/>
 Poliwag<br/>
 Poliwhirl<br/>
 Rhyhorn<br/>
-Weepinbell<br/><br/><br/>
+Weepinbell<br/><br/><hr>
 
-<h2>PokemonsToPowerUp.ini</h2><hr>
+<h2>PokemonsToPowerUp.ini</h2>
 This file contains a list for Pokemon to power up under the <b>UsePokemonsToPowerUpList</b> setting. The default list for this file looks like this:<br/><br/>
 
 Aerodactyl<br/>
