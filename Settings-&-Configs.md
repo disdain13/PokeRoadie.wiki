@@ -126,8 +126,7 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>AutoDeployAtTeamGyms</b><br/>If the bot comes across a gym for your team, which has room in it, it will automatically deploy your strongest pokemon to it. It is suggested you turn on <b>UseRevives</b> and <b>UsePotions</b> when you have this setting on. This way, if you are defeated, everything will be ok, and your pokemon can be redeployed. The <b>VisitGyms</b> setting must be true for this. Note: We will not be automating gym battles in any form. This may be the only gym related feature released, so it may not be worth the time of turning on <b>VisitGyms</b> setting. However, my argument for this single feature is that it is non-combative, and happens rarely. Through my testing, it would happen once or twice a day at most. In other words, we are not tipping the scales by filling an empty spot at the gym when we happen to come across one.<br/><br/>
 
- - <b>DevicePackageName</b><br/>This is the name of the mobile device you wish to emulate. The currently available options are:
-
+ - <b>DevicePackageName</b><br/>This is the name of the mobile device you wish to emulate. The current available options are:
   lg-optimus-g<br/>
   nexus7gen2<br/>
   nexus7gen1<br/>
