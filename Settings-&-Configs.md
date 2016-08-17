@@ -153,7 +153,6 @@ The primary settings file where most configuration will be done. In a few cases,
   yureka<br/>
   note3<br/>
   galaxy-tab-s84<br/>
-<br/><br/>
 
 <h2>ConfigItemList.ini</h2><hr>
 This file contains settings for automatic inventory management. While farming, your item inventory will grow out of control, and less important items will need to be discarded in order to make room for items you really want. This file specifies each item type in the game, and the maximum number to keep within your item inventory. If your inventory of a specific item goes above the specified amount, then anything in excess will be discarded. The default configuration for this file looks like this:<br/><br/>
