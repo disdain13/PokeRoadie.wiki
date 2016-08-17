@@ -163,9 +163,9 @@ ItemPokemonStorageUpgrade 100<br/>
 ItemItemStorageUpgrade 100<br/>
 
 <h2>PokemonsNotToCatch.ini</h2><hr>
-This file contains settings for Pokemons not be caught. The default configuration for this file looks like this:</br></br>
+This file contains settings for Pokemons not be caught. The default configuration for this file looks like this:<br/><br/>
 
-Zubat</br>
-Pidgey</br>
-Rattata</br>
+Zubat<br/>
+Pidgey<br/>
+Rattata<br/>
 
