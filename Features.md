@@ -20,7 +20,7 @@
 
  - <b>Statistics every x minutes</b><br />Detailed Pokemon stats.<br />Detailed Destination stats.<br />Ability to log all Pokemon.<br />Detailed Inventory Stats.<br/><br/>
 
- - <b>Dynamic Speed</b><br />Dynamically Adjust speed between 2-55kmph based upon next waypoint distance, and the time to get there.<br />Randomize Speed slightly to present more realistic simulation.<br/><br/>
+ - <b>Dynamic Speed</b><br />Dynamically Adjust speed between 4-18kmph based upon next waypoint distance, and the time to get there.<br />Randomize Speed slightly to present more realistic simulation.<br/><br/>
 
  - <b>PokeBall Selector</b><br/> Will now substitute a slightly better/worse ball based on inventory availability.<br/><br/>
 
