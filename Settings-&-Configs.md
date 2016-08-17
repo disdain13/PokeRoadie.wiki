@@ -163,14 +163,14 @@ ItemPokemonStorageUpgrade 100<br/>
 ItemItemStorageUpgrade 100<br/>
 
 <h2>PokemonsNotToCatch.ini</h2><hr>
-This file contains settings for Pokemons not be caught. The default configuration for this file looks like this:<br/><br/>
+This file contains a list for Pokemon to not be caught under the <b>UsePokemonToNotCatchList</b> setting. The default list for this file looks like this:<br/><br/>
 
 Zubat<br/>
 Pidgey<br/>
 Rattata<br/>
 
 <h2>PokemonsNotToTransfer.ini</h2><hr>
-This file contains settings for Pokemons not to be transferred. The default configuration for this file looks like this:<br/><br/>
+This file contains a list for Pokemon to not be transferred under the <b>TransferPokemon</b> setting. The default list for this file looks like this:<br/><br/>
 
 Aerodactyl<br/>
 Alakazam<br/>
