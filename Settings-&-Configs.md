@@ -126,7 +126,35 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>AutoDeployAtTeamGyms</b><br/>If the bot comes across a gym for your team, which has room in it, it will automatically deploy your strongest pokemon to it. It is suggested you turn on <b>UseRevives</b> and <b>UsePotions</b> when you have this setting on. This way, if you are defeated, everything will be ok, and your pokemon can be redeployed. The <b>VisitGyms</b> setting must be true for this. Note: We will not be automating gym battles in any form. This may be the only gym related feature released, so it may not be worth the time of turning on <b>VisitGyms</b> setting. However, my argument for this single feature is that it is non-combative, and happens rarely. Through my testing, it would happen once or twice a day at most. In other words, we are not tipping the scales by filling an empty spot at the gym when we happen to come across one.<br/><br/>
 
- - <b>DevicePackageName</b><br/>This is the name of the mobile device you wish to emulate. The currently available options are: lg-optimus-g,nexus7gen2,nexus7gen1,htc10,galaxy6,galaxy-s5-gold,lg-optimus-f6,nexus-5x,galaxy-s7-edge,asus-zenfone2,xperia-z5,galaxy-s4,nexus-6p,sony-z3-compact,lg-v10,galaxy-tab3,lg-g4,nexus5,xoom,galaxy-note-edge,amazon-fire-cm12,nexus4-chroma,melrose-s9,yureka,note3,galaxy-tab-s84<br/><br/><br/>
+ - <b>DevicePackageName</b><br/>This is the name of the mobile device you wish to emulate. The currently available options are:
+
+lg-optimus-g<br/>
+nexus7gen2<br/>
+nexus7gen1<br/>
+htc10<br/>
+galaxy6<br/>
+galaxy-s5-gold<br/>
+lg-optimus-f6<br/>
+nexus-5x<br/>
+galaxy-s7-edge<br/>
+asus-zenfone2<br/>
+xperia-z5<br/>
+galaxy-s4<br/>
+nexus-6p<br/>
+sony-z3-compact<br/>
+lg-v10<br/>
+galaxy-tab3<br/>
+lg-g4<br/>
+nexus5<br/>
+xoom<br/>
+galaxy-note-edge<br/>
+amazon-fire-cm12<br/>
+nexus4-chroma<br/>
+melrose-s9<br/>
+yureka<br/>
+note3<br/>
+galaxy-tab-s84<br/>
+<br/><br/><br/>
 
 <h2>ConfigItemList.ini</h2><hr>
 This file contains settings for automatic inventory management. While farming, your item inventory will grow out of control, and less important items will need to be discarded in order to make room for items you really want. This file specifies each item type in the game, and the maximum number to keep within your item inventory. If your inventory of a specific item goes above the specified amount, then anything in excess will be discarded. The default configuration for this file looks like this:<br/><br/>
