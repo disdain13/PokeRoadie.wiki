@@ -128,32 +128,32 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>DevicePackageName</b><br/>This is the name of the mobile device you wish to emulate. The currently available options are:
 
-lg-optimus-g<br/>
-nexus7gen2<br/>
-nexus7gen1<br/>
-htc10<br/>
-galaxy6<br/>
-galaxy-s5-gold<br/>
-lg-optimus-f6<br/>
-nexus-5x<br/>
-galaxy-s7-edge<br/>
-asus-zenfone2<br/>
-xperia-z5<br/>
-galaxy-s4<br/>
-nexus-6p<br/>
-sony-z3-compact<br/>
-lg-v10<br/>
-galaxy-tab3<br/>
-lg-g4<br/>
-nexus5<br/>
-xoom<br/>
-galaxy-note-edge<br/>
-amazon-fire-cm12<br/>
-nexus4-chroma<br/>
-melrose-s9<br/>
-yureka<br/>
-note3<br/>
-galaxy-tab-s84<br/>
+ - lg-optimus-g<br/>
+ - nexus7gen2<br/>
+ - nexus7gen1<br/>
+ - htc10<br/>
+ - galaxy6<br/>
+ - galaxy-s5-gold<br/>
+ - lg-optimus-f6<br/>
+ - nexus-5x<br/>
+ - galaxy-s7-edge<br/>
+ - asus-zenfone2<br/>
+ - xperia-z5<br/>
+ - galaxy-s4<br/>
+ - nexus-6p<br/>
+ - sony-z3-compact<br/>
+ - lg-v10<br/>
+ - galaxy-tab3<br/>
+ - lg-g4<br/>
+ - nexus5<br/>
+ - xoom<br/>
+ - galaxy-note-edge<br/>
+ - amazon-fire-cm12<br/>
+ - nexus4-chroma<br/>
+ - melrose-s9<br/>
+ - yureka<br/>
+ - note3<br/>
+ - galaxy-tab-s84<br/>
 <br/><br/><br/>
 
 <h2>ConfigItemList.ini</h2><hr>
