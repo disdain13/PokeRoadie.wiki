@@ -169,3 +169,27 @@ Zubat<br/>
 Pidgey<br/>
 Rattata<br/>
 
+<h2>PokemonsNotToTransfer.ini</h2><hr>
+This file contains settings for Pokemons not to be transferred. The default configuration for this file looks like this:<br/><br/>
+
+Aerodactyl<br/>
+Alakazam<br/>
+Arcanine<br/>
+Charizard<br/>
+Dragonite<br/>
+Exeggutor<br/>
+Farfetchd<br/>
+Grimer<br/>
+Gyarados<br/>
+Kangaskhan<br/>
+Magmar<br/>
+Mew<br/>
+Mewtwo<br/>
+Moltres<br/>
+MrMime<br/>
+Raichu<br/>
+Snorlax<br/>
+Tauros<br/>
+Victreebel<br/>
+Zapdos<br/>
+
