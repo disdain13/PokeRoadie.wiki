@@ -128,8 +128,8 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>DevicePackageName</b><br/>This is the name of the mobile device you wish to emulate. The currently available options are:
 
- - lg-optimus-g<br/>
- - nexus7gen2<br/>
+  lg-optimus-g<br/>
+  nexus7gen2<br/>
  - nexus7gen1<br/>
  - htc10<br/>
  - galaxy6<br/>
