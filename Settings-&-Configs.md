@@ -130,31 +130,31 @@ The primary settings file where most configuration will be done. In a few cases,
 
   lg-optimus-g<br/>
   nexus7gen2<br/>
- - nexus7gen1<br/>
- - htc10<br/>
- - galaxy6<br/>
- - galaxy-s5-gold<br/>
- - lg-optimus-f6<br/>
- - nexus-5x<br/>
- - galaxy-s7-edge<br/>
- - asus-zenfone2<br/>
- - xperia-z5<br/>
- - galaxy-s4<br/>
- - nexus-6p<br/>
- - sony-z3-compact<br/>
- - lg-v10<br/>
- - galaxy-tab3<br/>
- - lg-g4<br/>
- - nexus5<br/>
- - xoom<br/>
- - galaxy-note-edge<br/>
- - amazon-fire-cm12<br/>
- - nexus4-chroma<br/>
- - melrose-s9<br/>
- - yureka<br/>
- - note3<br/>
- - galaxy-tab-s84<br/>
-<br/><br/><br/>
+  nexus7gen1<br/>
+  htc10<br/>
+  galaxy6<br/>
+  galaxy-s5-gold<br/>
+  lg-optimus-f6<br/>
+  nexus-5x<br/>
+  galaxy-s7-edge<br/>
+  asus-zenfone2<br/>
+  xperia-z5<br/>
+  galaxy-s4<br/>
+  nexus-6p<br/>
+  sony-z3-compact<br/>
+  lg-v10<br/>
+  galaxy-tab3<br/>
+  lg-g4<br/>
+  nexus5<br/>
+  xoom<br/>
+  galaxy-note-edge<br/>
+  amazon-fire-cm12<br/>
+  nexus4-chroma<br/>
+  melrose-s9<br/>
+  yureka<br/>
+  note3<br/>
+  galaxy-tab-s84<br/>
+<br/><br/>
 
 <h2>ConfigItemList.ini</h2><hr>
 This file contains settings for automatic inventory management. While farming, your item inventory will grow out of control, and less important items will need to be discarded in order to make room for items you really want. This file specifies each item type in the game, and the maximum number to keep within your item inventory. If your inventory of a specific item goes above the specified amount, then anything in excess will be discarded. The default configuration for this file looks like this:<br/><br/>
