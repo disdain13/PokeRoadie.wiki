@@ -162,6 +162,13 @@ ItemIncubatorBasic 100<br/>
 ItemPokemonStorageUpgrade 100<br/>
 ItemItemStorageUpgrade 100<br/>
 
+<h2>DestinationCoords.ini</h2><hr>
+This file contains a list of coordinates for the bot to travel to under the <b>DestinationsEnabled</b> setting. The default list for this file looks like this:<br/><br/>
+
+34.0114062:-118.495009:18.82:California, Santa Monica Beach<br/>
+33.9852255:-118.4716024:18.31:California, Venice Beach<br/>
+33.9799683:-118.4615049:17.35:California, Marina Del Ray<br/>
+
 <h2>PokemonsNotToCatch.ini</h2><hr>
 This file contains a list for Pokemon to not be caught under the <b>UsePokemonToNotCatchList</b> setting. The default list for this file looks like this:<br/><br/>
 
