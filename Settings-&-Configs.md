@@ -193,3 +193,27 @@ Tauros<br/>
 Victreebel<br/>
 Zapdos<br/>
 
+<h2>PokemonsToEvolve.ini</h2><hr>
+This file contains a list for Pokemon to evolve under the <b>EvolvePokemon</b> setting. The default list for this file looks like this:<br/><br/>
+
+Abra<br/>
+Bellsprout<br/>
+Charmander<br/>
+Charmeleon<br/>
+Dragonair<br/>
+Dratini<br/>
+Eevee<br/>
+Exeggcute<br/>
+Geodude<br/>
+Graveler<br/>
+Growlithe<br/>
+Kadabra<br/>
+Machoke<br/>
+Machop<br/>
+Magby<br/>
+Magikarp<br/>
+Pikachu<br/>
+Poliwag<br/>
+Poliwhirl<br/>
+Rhyhorn<br/>
+Weepinbell<br/>
