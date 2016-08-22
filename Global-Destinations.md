@@ -2,7 +2,7 @@ PokeRoadie will grind the world for you, harvesting pokestops/pokemon at each <i
 
 <h3>Enable It</h3>
 <b>Edit Configs\Settings.xml</b><br/>
-Enable <i>Global Destinations</i> by setting the <b>DestinationsEnabled</b> value to <i>true</i> in the in this file. The time spent at each destination can be configured by setting the <b>MinutesPerDestination</b> value in the here as well. <br/><br/>
+Enable <i>Global Destinations</i> by setting the <b>DestinationsEnabled</b> value to <i>true</i> in the in this file. The time spent at each destination can be configured by setting the <b>MinutesPerDestination</b> value in the here as well. Keep in mind that when the last destination completes, it will cycle back to the first. Plan your route accordingly. <br/><br/>
 
 <h3>Tell It Where to Go</h3>
 <b>Edit Configs\DestinationCoords.ini</b><br/>
