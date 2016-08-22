@@ -5,6 +5,7 @@ PokeRoadie is vastly configurable. The advanced features can currently be access
 <h2>Settings.xml</h2>
 The primary settings file where most configuration will be done. In a few cases, like <a href="https://github.com/disdain13/PokeRoadie/wiki/Global-Destinations" title="read about this kewl feature">Global Destinations</a> and Recycling, you will go into other files.<br/><br/>
 
+*Account Settings
  - <b>AuthType</b><br/>The type of login authentication for PokemonGo. Valid values are (default) <b>Google</b>, and <b>Ptc</b>.<br/><br/>
 
  - <b>Username</b><br/>Username for the account you want to login with. This is used for both Google and Ptc.<br/><br/>
