@@ -22,8 +22,6 @@
 
  - <b>Dynamic Speed</b><br />Dynamically Adjust speed between 4-18kmph based upon next waypoint distance, and the time to get there.<br />Randomize Speed slightly to present more realistic simulation.<br/><br/>
 
- - <b>PokeBall Selector</b><br/> Will now substitute a slightly better/worse ball based on inventory availability.<br/><br/>
-
  - <b>Pokemon Moves Imported</b><br/>All the pokemon move/attack/status information imported.<br/>Used in NEW <i>True Value</i> calculations for determining the value of a pokemon.<br/>Uses 5 points of interest for calculating pokemon value, will be extended to 8 in the near future.<br/><br/>
 
  - <b>Settings Re-Write</b><br/> Have re-written the entire settings system to work out of the "Configs" directory.<br/>No longer using user specific settings stored in the AppData.<br/><br/>
@@ -33,4 +31,10 @@
  - <b>Evolution Re-Write</b><br/>More configurable evolution system.<br/><br/>
 
  - <b>Power-Up System - New!</b><br/>Automatically power-up pokemon using the same methodology as our Evolution and Transfer systems.<br/><br/>
+ 
+ - <b>Assign Pokemon to Gym - New!</b><br/>Automatically have your strongest pokemon assigned to a gym that your team currently controls.<br/><br/>
+ 
+ - <b>Join Teams - New!</b><br/>Upon reaching level 5 and visiting a gym your trainer will join the team of your choice.<br/><br/>
+  
+ 
 
