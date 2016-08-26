@@ -30,7 +30,7 @@ The primary settings file where most configuration will be done. In a few cases,
 
  - <b>MaxSpeed</b><br/>The maximum speed (in kilometers per hour) your player will walk/drive when exploring a destination for pokestops and pokemon. Setting this above 80 usually results in pokemon fleeing during encounters.<br/><br/>
 
- - <b>MaxDistance</b><br/>The maximum radius in meters to explore around your current destination.<br/><br/>
+ - <b>MaxDistance</b><br/>The maximum radius in meters to explore around each waypoint.<br/><br/>
 
  - <b>MaxDistanceForLongTravel</b><br/>The maximum distance in meters to travel in order to reach a pokestop or gym.<br/><br/>
  
