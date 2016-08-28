@@ -8,8 +8,3 @@ PokeRoadie is an extremely easy-to-use bot for automating gameplay on PokemonGo.
 Join our Discord server @ https://discord.gg/EZ3MNWT
 </p>
 
-<p align="center">
-  <a href="https://discord.gg/EZ3MNWT">
-    <img src="https://camo.githubusercontent.com/30274558fe6f8832b31ff5ae3a63a2a79a3f3b4e/68747470733a2f2f646973636f72646170702e636f6d2f6170692f6775696c64732f3231333639343238383433313830383531332f7769646765742e706e673f7374796c653d62616e6e657232" data-canonical-src="https://discordapp.com/api/guilds/215087169050509312/widget.png?style=banner2" style="max-width:100%;">
-  </a>
-</p>
